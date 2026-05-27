@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="mendix.nativeaccordion.NativeAccordion"
+    pluginWidget="true"
+    needsEntityContext="true"
+    offlineCapable="true"
+    supportedPlatform="Native"
+    xmlns="http://www.mendix.com/widget/1.0/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+
+    <name>Native Accordion</name>
+    <description>Accordion widget for Native Mobile</description>
+    <icon />
+
+    <properties>
+
+        <!-- Title -->
+        <property key="title" type="widgets">
+            <caption>Title</caption>
+            <category>General</category>
+            <description>Accordion header widgets</description>
+        </property>
+
+        <!-- Content -->
+        <property key="content" type="widgets">
+            <caption>Content</caption>
+            <category>General</category>
+            <description>Accordion body widgets</description>
+        </property>
+
+        <!-- Expand Icon -->
+        <property key="expandIcon" type="image">
+            <caption>Expand Icon</caption>
+            <category>General</category>
+            <description>Icon shown when accordion is collapsed</description>
+        </property>
+
+        <!-- Collapse Icon -->
+        <property key="collapseIcon" type="image">
+            <caption>Collapse Icon</caption>
+            <category>General</category>
+            <description>Icon shown when accordion is expanded</description>
+        </property>
+
+    </properties>
+</widget>
