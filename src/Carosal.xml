@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget
+    id="mendix.carosal.Carosal"
+    pluginWidget="true"
+    needsEntityContext="false"
+    offlineCapable="true"
+    supportedPlatform="Native"
+    xmlns="http://www.mendix.com/widget/1.0/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd"
+>
+
+    <name>Carosal</name>
+
+    <description>
+        Two card swipe carousel
+    </description>
+
+    <icon />
+
+    <properties>
+
+        <propertyGroup caption="Slides">
+
+            <property
+                key="container1"
+                type="widgets"
+            >
+                <caption>Container 1</caption>
+                <description>
+                    Add widgets to this container to create the first slide of the carousel.
+                </description>
+            </property>
+
+            <property
+                key="container2"
+                type="widgets"
+            >
+                <caption>Container 2</caption>
+                <description>
+                    Add widgets to this container to create the second slide of the carousel.
+                </description>
+            </property>
+
+        </propertyGroup>
+
+    </properties>
+
+</widget>
