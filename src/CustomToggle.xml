@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="mendix.customtoggle.CustomToggle" pluginWidget="true" needsEntityContext="true" offlineCapable="true"
+        supportedPlatform="Native"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Custom Toggle</name>
+    <description>My widget description</description>
+    <icon/>
+    <properties>
+       <propertyGroup caption="General">
+            <property key="sampleText" type="attribute" required="false">
+                <caption>Default value</caption>
+                <description>Sample text input</description>
+                <attributeTypes>
+                    <attributeType name ="Boolean"/>
+                </attributeTypes>
+            </property>
+
+            <property key="actions" type="action" required="false">
+                <caption>On Click</caption>
+                <description>Action to execute on click</description>
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>
